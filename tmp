@@ -1,17 +1,1 @@
-Hi,
 
-
-
-Thank you for the follow-up question.
-
- 
-
-Standard Intel product burn-in test programs apply a single force current between 30 µA and 175 µA, selected based on the RTD resistance value. For SRAM burn-in specifically, a 170 µA force current is used to calculate temperature from measured voltage post-calibration.
-
- 
-
-Each DUT’s RTDs are characterized in a separate test socket on a different ATE, which passes per-DUT slope and offset trim values to the burn-in test program. Because the RTD1 and RTD2 ranges listed below account for part-to-part (DUT-to-DUT) variation across multiple units, they represent population bounds rather than individual device characteristics and cannot be used to determine slope. Based on the limited sample data available, the typical SRAM RTD slope is approximately 4.85 Ω/°C.
-
- 
-
-Please feel free to let me know if you have an additional question
